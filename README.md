@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/github-banner.svg" width="100%" alt="Deep Knowledge Space — The Practical AI Engineering Channel. Build, Break, Debug, Deploy." />
+<img src="assets/github-banner.png.png" width="100%" alt="Deep Knowledge Space — The Practical AI Engineering Channel. Build, Break, Debug, Deploy." />
 
 **Learn AI by building, debugging and deploying real systems.**
 
